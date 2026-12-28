@@ -1,0 +1,13 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "ast-artifact-l0-001",
+  "level": 0,
+  "title": "Placeholder artwork 001",
+  "media": [
+    {
+      "media_id": "ast-media-001",
+      "role": "primary",
+      "manifest": "./media/ast-media-001.manifest.json"
+    }
+  ]
+}
