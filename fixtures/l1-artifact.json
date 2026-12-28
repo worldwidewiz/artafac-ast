@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "ast-artifact-l1-001",
+  "level": 1,
+  "title": "Placeholder artwork 001",
+  "artist": "Example Artist",
+  "created": {
+    "value": "2026",
+    "precision": "year"
+  },
+  "medium": ["acrylic", "graphite"],
+  "dimensions": {
+    "width": 40,
+    "height": 50,
+    "depth": null,
+    "unit": "cm"
+  },
+  "description": {
+    "text": "Synthetic fixture description for UI and validation testing.",
+    "authorship": "fixture"
+  },
+  "rights": {
+    "status": "example-only",
+    "statement": "Synthetic fixture. Not a real artwork or rights grant."
+  },
+  "level": 1,
+  "media": [
+    {
+      "media_id": "ast-media-001",
+      "role": "primary",
+      "manifest": "./media/ast-media-001.manifest.json"
+    },
+    {
+      "media_id": "ast-media-002",
+      "role": "detail",
+      "manifest": "./media/ast-media-002.manifest.json"
+    }
+  ]
+}
