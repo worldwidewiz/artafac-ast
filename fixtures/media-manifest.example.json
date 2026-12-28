@@ -1,0 +1,45 @@
+{
+  "manifest_version": "0.1.0",
+  "media_id": "ast-media-001",
+  "source": {
+    "uri": "external://placeholder/source/ast-media-001",
+    "media_type": "image/jpeg",
+    "filename": "placeholder-original.jpg",
+    "preservation": "external-original"
+  },
+  "renditions": {
+    "sm": {
+      "filename": "image-sm.jpg",
+      "uri": "external://placeholder/renditions/ast-media-001/image-sm.jpg",
+      "media_type": "image/jpeg",
+      "width": 480,
+      "height": 600,
+      "bytes": 42000
+    },
+    "md": {
+      "filename": "image-md.jpg",
+      "uri": "external://placeholder/renditions/ast-media-001/image-md.jpg",
+      "media_type": "image/jpeg",
+      "width": 960,
+      "height": 1200,
+      "bytes": 138000
+    },
+    "lg": {
+      "filename": "image-lg.jpg",
+      "uri": "external://placeholder/renditions/ast-media-001/image-lg.jpg",
+      "media_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "bytes": 460000
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "source_checksum": "replace-with-real-source-checksum"
+  },
+  "processing": {
+    "profile": "artafac-image-v0.1",
+    "generated_at": "replace-with-ISO-8601-timestamp",
+    "tool": "replace-with-processor-and-version"
+  }
+}
