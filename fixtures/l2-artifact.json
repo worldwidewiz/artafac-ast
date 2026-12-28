@@ -1,0 +1,62 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "ast-artifact-l2-001",
+  "level": 2,
+  "title": "Placeholder artwork 001",
+  "artist": "Example Artist",
+  "created": {
+    "value": "2026",
+    "precision": "year"
+  },
+  "medium": ["acrylic", "graphite"],
+  "dimensions": {
+    "width": 40,
+    "height": 50,
+    "depth": null,
+    "unit": "cm"
+  },
+  "description": {
+    "text": "Synthetic fixture description for UI and validation testing.",
+    "authorship": "fixture"
+  },
+  "rights": {
+    "status": "example-only",
+    "statement": "Synthetic fixture. Not a real artwork or rights grant."
+  },
+  "relationships": [
+    {
+      "type": "study-for",
+      "target_artifact_id": "ast-artifact-l2-study-001",
+      "note": "Synthetic relationship fixture."
+    }
+  ],
+  "annotations": [
+    {
+      "annotation_id": "ast-annotation-001",
+      "type": "process-note",
+      "text": "Synthetic artist-process note.",
+      "author_type": "artist",
+      "status": "example"
+    },
+    {
+      "annotation_id": "ast-annotation-002",
+      "type": "agent-observation",
+      "text": "Synthetic agent suggestion, not artist-approved.",
+      "author_type": "agent",
+      "status": "proposed"
+    }
+  ],
+  "level": 2,
+  "media": [
+    {
+      "media_id": "ast-media-001",
+      "role": "primary",
+      "manifest": "./media/ast-media-001.manifest.json"
+    },
+    {
+      "media_id": "ast-media-002",
+      "role": "detail",
+      "manifest": "./media/ast-media-002.manifest.json"
+    }
+  ]
+}
